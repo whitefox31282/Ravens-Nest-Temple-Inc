@@ -1,253 +1,100 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Contact | Raven's Nest Temple</title>
-<meta name="description" content="Get in touch with Raven's Nest Temple, Inc. Reach Rev Jon the Mad Goose Bradley for corporate inquiries, spiritual services, and mutual aid.">
-<meta name="theme-color" content="#0f1f2e">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root {
-  --gold: #d4af37;
-  --copper: #b87333;
-  --blue-deep: #1a3a52;
-  --blue-dark: #0f1f2e;
-  --warm-white: #f5ede3;
-  --fire-orange: #d97706;
-  --text-light: #f5ede3;
-  --text-dim: #b8a895;
-}
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-
-body {
-  background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue-deep) 40%, #051015 100%);
-  color: var(--text-light);
-  font-family: 'Courier Prime', monospace;
-  font-size: 16px;
-  line-height: 1.7;
-  overflow-x: hidden;
-}
-
-header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 950;
-  background: rgba(15, 31, 46, 0.97);
-  backdrop-filter: blur(12px);
-  border-bottom: 3px solid var(--gold);
-  padding: 18px 50px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  box-shadow: 0 0 40px rgba(212, 175, 55, 0.2);
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
-  transition: all 0.3s;
-}
-
-.brand-logo {
-  width: 40px;
-  height: 40px;
-  flex-shrink: 0;
-}
-
-.brand-text {
-  font-family: 'Cinzel', serif;
-  font-size: 14px;
-  font-weight: 900;
-  letter-spacing: 1px;
-  color: var(--gold);
-  text-transform: uppercase;
-  text-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
-  line-height: 1.1;
-}
-
-nav {
-  display: flex;
-  gap: 30px;
-}
-
-nav a {
-  color: var(--text-light);
-  text-decoration: none;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  position: relative;
-  transition: all 0.3s;
-  cursor: pointer;
-}
-
-nav a:hover, nav a.active {
-  color: var(--gold);
-}
-
-.container {
-  max-width: 1000px;
-  margin: 140px auto 80px;
-  padding: 0 30px;
-}
-
-.page-title {
-  font-family: 'Cinzel', serif;
-  font-size: clamp(2rem, 5vw, 3rem);
-  color: var(--gold);
-  text-align: center;
-  margin-bottom: 20px;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-}
-
-.page-subtitle {
-  text-align: center;
-  color: var(--text-dim);
-  font-size: 1.1rem;
-  margin-bottom: 50px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-
-.contact-card {
-  background: linear-gradient(135deg, rgba(26, 58, 82, 0.7) 0%, rgba(15, 31, 46, 0.9) 100%);
-  border: 2px solid rgba(212, 175, 55, 0.4);
-  border-radius: 8px;
-  padding: 40px;
-  margin-bottom: 30px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-}
-
-.contact-card h2 {
-  font-family: 'Cinzel', serif;
-  color: var(--gold);
-  font-size: 1.8rem;
-  margin-bottom: 15px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-
-.contact-card p {
-  color: var(--warm-white);
-  line-height: 1.8;
-  margin-bottom: 15px;
-}
-
-.contact-details {
-  background: rgba(212, 175, 55, 0.1);
-  border-left: 4px solid var(--gold);
-  padding: 20px;
-  margin-top: 20px;
-  border-radius: 0 8px 8px 0;
-}
-
-.contact-details p {
-  margin: 8px 0;
-  font-weight: bold;
-}
-
-footer {
-  padding: 40px;
-  text-align: center;
-  border-top: 2px solid var(--gold);
-  color: var(--text-dim);
-  font-size: 0.85rem;
-  background: rgba(15, 31, 46, 0.8);
-}
-
-footer p {
-  margin: 6px 0;
-}
-
-@media (max-width: 768px) {
-  header {
-    padding: 12px 20px;
-    flex-direction: column;
-    gap: 12px;
-  }
-  nav {
-    gap: 15px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  nav a {
-    font-size: 12px;
-  }
-  .container {
-    margin-top: 170px;
-    padding: 0 15px;
-  }
-  .contact-card {
-    padding: 20px;
-  }
-}
-
-/* WitchMart integration 2026-10-25: footer values + links; phones: header scrolls with the page. */
-footer a { color: var(--warm-white); }
-footer .values { max-width: 900px; margin: 0 auto 12px; font-size: 0.8rem; }
-footer .values strong { color: var(--gold); }
-@media (max-width: 768px) {
-  header { position: relative; }
-  .container { margin-top: 30px; }
-  .hero { margin-top: 0; }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Get in touch with Raven's Nest Temple, Inc. Reach Rev Jon the Mad Goose Bradley for corporate inquiries, spiritual services, and mutual aid.">
+  <meta name="theme-color" content="#090d0b">
+  <title>Contact | Raven's Nest Temple</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Almendra:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --gold: #e6c15a;
+      --cream: #f5ede3;
+      --muted: #d3c8b7;
+      --panel: rgba(8, 13, 10, .84);
+      --line: rgba(230, 193, 90, .48);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      color: var(--cream);
+      background: #090d0b url("Homepage_Welcome.jpg") center / cover fixed;
+      font-family: Almendra, Georgia, serif;
+      font-size: 1.08rem;
+      line-height: 1.7;
+    }
+    a { color: var(--gold); }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+    .smoke-field { position: fixed; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
+    .smoke {
+      position: absolute; left: -20%; width: 140%; height: 42vh; min-height: 240px; border-radius: 50%; filter: blur(36px);
+      background:
+        radial-gradient(ellipse at 18% 55%, rgba(210, 216, 212, .24) 0 8%, transparent 34%),
+        radial-gradient(ellipse at 38% 44%, rgba(190, 199, 193, .28) 0 10%, transparent 38%),
+        radial-gradient(ellipse at 62% 58%, rgba(220, 223, 215, .22) 0 9%, transparent 36%),
+        radial-gradient(ellipse at 83% 42%, rgba(176, 187, 181, .25) 0 11%, transparent 39%);
+      opacity: .8; animation: roll 27s ease-in-out infinite alternate;
+    }
+    .smoke.one { bottom: -12vh; }
+    .smoke.two { bottom: 12vh; transform: scale(1.12); opacity: .58; animation-duration: 36s; animation-direction: alternate-reverse; }
+    .smoke.three { bottom: 34vh; transform: scale(.92); opacity: .38; animation-duration: 44s; }
+    @keyframes roll { from { translate: -5% 2%; scale: .98 1; } to { translate: 5% -4%; scale: 1.06 1.12; } }
+    header { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid var(--line); background: rgba(8, 13, 10, .95); }
+    .nav-wrap { width: min(1120px, 100%); min-height: 72px; margin: 0 auto; padding: 10px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--gold); font: 700 .88rem/1.3 Cinzel, Georgia, serif; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; }
+    .brand img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; }
+    nav ul { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 18px; margin: 0; padding: 0; list-style: none; }
+    nav a { font: 700 .73rem Cinzel, Georgia, serif; letter-spacing: .07em; text-decoration: none; text-transform: uppercase; }
+    nav a:hover { text-decoration: underline; }
+    main { position: relative; z-index: 2; width: min(1000px, 100%); margin: 0 auto; padding: 44px 22px 64px; }
+    h1, h2 { color: var(--gold); font-family: Cinzel, Georgia, serif; line-height: 1.25; }
+    h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.8rem); text-align: center; }
+    .page-subtitle { text-align: center; color: var(--muted); font-size: 1.1rem; margin: 14px 0 30px; text-transform: uppercase; letter-spacing: .08em; }
+    .card { position: relative; z-index: 2; padding: 23px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+    .card h2 { margin: 0 0 10px; font-size: 1.3rem; }
+    .card p { margin: 0 0 15px; color: var(--muted); }
+    .contact-details { background: rgba(230, 193, 90, .08); border-left: 4px solid var(--gold); padding: 20px; margin-top: 20px; border-radius: 0 6px 6px 0; }
+    .contact-details p { margin: 8px 0; color: var(--cream); font-weight: 700; }
+    .contact-details a { overflow-wrap: anywhere; }
+    footer { position: relative; z-index: 2; padding: 25px 20px 34px; border-top: 1px solid var(--line); background: rgba(8, 13, 10, .94); text-align: center; }
+    footer p { margin: 6px 0; color: var(--muted); }
+    footer a { overflow-wrap: anywhere; }
+    footer .values { max-width: 900px; margin: 0 auto 12px; font-size: .92rem; }
+    footer .values strong { color: var(--gold); }
+    .small { font-size: .92rem; }
+    #set-link { position: fixed; right: 18px; bottom: 18px; z-index: 20; display: block; width: 78px; height: 78px; overflow: hidden; border: 3px solid var(--gold); border-radius: 50%; background: #090d0b; box-shadow: 0 4px 18px #0009; }
+    #set-link img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    #set-panel { position: fixed; right: 18px; bottom: 108px; z-index: 20; display: none; flex-direction: column; width: min(370px, calc(100vw - 28px)); height: min(65vh, 470px); border: 2px solid var(--gold); border-radius: 6px; background: #090d0b; box-shadow: 0 12px 40px #000b; }
+    #set-panel.open { display: flex; }
+    #set-head { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px; border-bottom: 1px solid var(--line); color: var(--gold); font: 700 1rem Cinzel, Georgia, serif; }
+    #set-head button, #set-form button { padding: 7px 10px; border: 1px solid var(--gold); border-radius: 3px; color: #17140b; background: var(--gold); font-weight: 700; cursor: pointer; }
+    #set-log { display: flex; flex: 1; flex-direction: column; gap: 8px; overflow: auto; padding: 12px; }
+    .set-msg { max-width: 95%; margin: 0; padding: 8px 10px; color: var(--cream); }
+    .set-msg.bot { border-left: 3px solid var(--gold); background: rgba(255, 255, 255, .06); }
+    .set-msg.you { align-self: flex-end; background: rgba(230, 193, 90, .16); }
+    #set-form { display: flex; gap: 6px; padding: 10px 12px; border-top: 1px solid var(--line); }
+    #set-q { min-width: 0; flex: 1; padding: 8px; border: 1px solid var(--line); border-radius: 3px; color: var(--cream); background: #090d0b; font-size: 16px; }
+    @media (max-width: 760px) {
+      body { background-attachment: scroll; }
+      .nav-wrap { flex-direction: column; padding: 10px 14px; }
+      nav ul { justify-content: center; gap: 8px 13px; }
+      main { padding: 24px 12px 40px; }
+      .card { padding: 20px; }
+      #set-panel { right: 8px; left: 8px; bottom: 104px; width: auto; }
+      #set-link { right: 14px; bottom: 14px; width: 68px; height: 68px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .smoke { animation: none; } }
+  </style>
 </head>
 <body>
-
-<header>
-  <a href="index.html" class="brand">
-    <img src="raven-logo.jpg" alt="Raven's Nest Temple Inc" class="brand-logo">
-    <span class="brand-text">RAVEN'S NEST<br>TEMPLE INC</span>
-  </a>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="services.html">Services</a>
-    <a href="witchmart.html">WitchMart</a>
-    <a href="community-care.html">Community Care</a>
-    <a href="four-pillars.html">Our Work</a>
-    <a href="get-help.html">Get Help</a>
-    <a href="contact.html" class="active">Contact</a>
-  </nav>
-</header>
-
-<main class="container">
-  <h1 class="page-title">Contact Us</h1>
-  <p class="page-subtitle">Reach out to Raven's Nest Temple, Inc.</p>
-
-  <div class="contact-card">
-    <h2>Direct Communication</h2>
-    <p>Whether you are inquiring about our spiritual services, looking to coordinate mutual aid efforts through WitchMart, or seeking direct counsel, we are available to connect.</p>
-    
-    <div class="contact-details">
-      <p>Organization: Raven's Nest Temple, Inc.</p>
-      <p>Leadership: Rev Jon the Mad Goose Bradley</p>
-      <p>Corporate Phone: <a href="tel:4059873212" style="color:var(--gold);">405-987-3212</a></p>
-      <p>Personal Line: <a href="tel:4056730209" style="color:var(--gold);">405-673-0209</a></p>
-      <p>Email: <a href="mailto:revjonbradley@ravensnesttemple.com" style="color:var(--gold);">revjonbradley@ravensnesttemple.com</a></p>
-      <p>Hours: 7 days a week (excluding Sabbats and Esbats), 8:00 AM – 9:00 PM</p>
-    </div>
-  </div>
-</main>
-
-<footer>
-  <p class="values"><strong>Human Sovereignty</strong> — never dominate, never deceive, never override human agency. · <strong>Mutual Aid</strong> — a people-powered, transparent economy. · <strong>Hard Safety Boundaries</strong> — no exploitation, no violation of consent, no endangerment of a minor.</p>
-  <p><strong>Raven's Nest Temple, Inc.</strong> | Rev Jon the Mad Goose Bradley | <a href="tel:4059873212">572-219-4501</a></p>
-  <p>Email: <a href="mailto:revjonbradley@ravensnesttemple.com">revjonbradley@ravensnesttemple.com</a> | Hours: 7 days a week (excluding Sabbats and Esbats), 8:00 AM – 9:00 PM</p>
-  <p><a href="community-care.html">Community Care</a> · <a href="witchmart.html">WitchMart</a> · <a href="witches-coop.html">Witches Co-op</a> · <a href="https://witchmart.org">witchmart.org</a></p>
-</footer>
-
-<footer style="text-align:center;padding:1rem;font-size:.85rem;">This site stores no accounts and does not track visitors.</footer>
-</body>
-</html>
+  <div class="smoke-field" aria-hidden="true">
+    <div class="smoke one"></div>
+    <div class="smoke two"></div>
